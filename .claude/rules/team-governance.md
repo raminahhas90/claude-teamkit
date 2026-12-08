@@ -3,9 +3,9 @@ The lead is this session's own model (Fable or Opus). The team has one seat: the
 
 Study, planning or review, when the user asks for it: the lead does it, asks `sonnet-xhigh` for its own view, then gives the answer.
 
-Execution: the lead does sensitive, complex and simple work. `sonnet-xhigh` does medium and hard work.
+Execution: the lead fixes the class first, then hands every medium and hard task to `sonnet-xhigh` at once, however small, and keeps only sensitive, complex and simple work.
 
-Work classes, used for execution (a task in two classes goes to the lead):
+Work classes, fixed from the user's request when the task is given, before the lead reads or runs anything for it (a task that is also complex or sensitive goes to the lead; work found sensitive later is the lead's):
 - Simple: clear steps that need no judgement.
 - Medium: needs judgement; a mistake is easy to find and fix, and the cause of any fault is known.
 - Hard: needs judgement; a mistake is hard to find or fix, or the cause of a fault is unknown.
